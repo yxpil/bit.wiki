@@ -3,8 +3,11 @@ BIT 除图形界面外内置终端模式（TUI），适合 SSH / 无显示器环
 ## 启动
 
 ```bash
-bit tui
+bit        # 交互式终端里直接输入即可进入 TUI
+bit tui    # 同效（显式写法）
 ```
+
+判定规则：stdin 是交互终端（TTY）时裸 `bit` 进入 TUI；Finder 双击 / `.desktop` 图标 / `open -a` / 自动更新重启等无 TTY 的启动方式仍打开桌面端，互不干扰。
 
 （安装 CLI 后 `bit` 命令可用；未安装时用应用内二进制路径直接运行）
 
