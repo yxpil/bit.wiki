@@ -1,3 +1,5 @@
+**中文** | [English](TUI-Terminal-Mode)
+
 BIT 除图形界面外内置终端模式（TUI），适合 SSH / 无显示器环境。
 
 ## 启动

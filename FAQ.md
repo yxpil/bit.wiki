@@ -1,3 +1,5 @@
+**中文** | [English](FAQ)
+
 ## 安装与启动
 
 ### macOS 提示"已损坏，无法打开"？
@@ -21,7 +23,7 @@ xattr -cr /Applications/BIT.app
 ### Linux AppImage 无法执行？
 
 ```bash
-chmod +x BIT_0.5.0_amd64.AppImage && ./BIT_0.5.0_amd64.AppImage
+chmod +x BIT_0.5.6_amd64.AppImage && ./BIT_0.5.6_amd64.AppImage
 ```
 
 ### ChromeOS 能用吗？
